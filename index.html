@@ -104,11 +104,11 @@ html.no-s{overflow:hidden}
 .tx h3{font-size:2.2rem;margin:2px 0 8px}
 .tx p{color:var(--mut);font-weight:300;font-size:1.15rem;max-width:430px}
 .fg{position:relative;aspect-ratio:4/3;border-radius:28px;background:linear-gradient(135deg,#fff,var(--fo));border:8px solid #fff;box-shadow:var(--sh);overflow:visible;margin:0}
-.fg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:20px;clip-path:circle(0% at 50% 50%);transition:clip-path 1.6s cubic-bezier(.3,.7,.2,1)}
+.fg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:20px;clip-path:circle(0% at 50% 50%);transition:clip-path .6s cubic-bezier(.3,.7,.2,1)}
 .ch.on .fg img{clip-path:circle(80% at 50% 50%)}
 html:not(.js) .fg img{clip-path:none}
 .fg:after{content:"";position:absolute;inset:-14px;border-radius:36px;border:3px solid var(--wt);opacity:0;transform:scale(.92)}
-.ch.on .fg:after{animation:ring 2.4s .6s ease-out}
+.ch.on .fg:after{animation:ring 1.6s .2s ease-out}
 @keyframes ring{0%{opacity:.8;transform:scale(.94)}100%{opacity:0;transform:scale(1.08)}}
 @media(max-width:860px){
 .pipe{left:auto;right:12px;margin:0;width:18px}
@@ -245,11 +245,11 @@ section{padding:70px 0}.cb{padding:56px 20px}
 <section class="sto" id="story" style="padding-top:40px"><div class="w">
 <span class="tg rv">الحكاية</span><h2 class="rv">من قطرة… إلى ماءٍ رائق</h2><p class="sub rv">تابع رحلة الماء في الأنبوب: كل محطة فصل من حكاية الصيانة معنا.</p>
 <div class="stp" id="stp"><div class="pipe" aria-hidden="true"><i></i></div>
-<article class="ch"><div class="tx rv"><small>الفصل الأول</small><h3>تبدأ بقطرة</h3><p>كل شيء يبدأ بقطرة تتسرب خلف الحوض، أو بلاعة بطيئة، أو خلاط لا يغلق جيدًا. وتجاهلها يكبّر المشكلة.</p></div><figure class="fg"><img src="1.jpg" alt="تسريب مياه من أنبوب تحت الحوض" width="800" height="600" loading="lazy" onerror="this.remove()"></figure><b class="jn">1</b></article>
-<article class="ch r"><div class="tx rv"><small>الفصل الثاني</small><h3>اتصال واحد… وعدّة جاهزة</h3><p>تتصل أو ترسل واتساب وتصف المشكلة وترفق صورة. نحدد معك الخطوة المناسبة ونوضح لك التفاصيل قبل البدء.</p></div><figure class="fg"><img src="2.jpg" alt="عدة السباكة من مفاتيح وأدوات" width="800" height="600" loading="lazy" onerror="this.remove()"></figure><b class="jn">2</b></article>
-<article class="ch"><div class="tx rv"><small>الفصل الثالث</small><h3>نصل ونبدأ العمل</h3><p>نصل إلى موقعك داخل الرياض ونبدأ بتنفيذ الإصلاح أو التركيب المتفق عليه بعناية وترتيب.</p></div><figure class="fg"><img src="3.jpg" alt="سباك يصلح وصلة أنبوب بمفتاح" width="800" height="600" loading="lazy" onerror="this.remove()"></figure><b class="jn">3</b></article>
-<article class="ch r"><div class="tx rv"><small>الفصل الرابع</small><h3>نختم بإتقان</h3><p>نتأكد من عمل ما تم تنفيذه، ونترك المكان مرتبًا، ونوضح لك ما يلزم للعناية به.</p></div><figure class="fg"><img src="4.jpg" alt="حمام حديث بحوض وخلاط جديدين" width="800" height="600" loading="lazy" onerror="this.remove()"></figure><b class="jn">4</b></article>
-<article class="ch"><div class="tx rv"><small>الفصل الأخير</small><h3>ويعود الماء رائقًا</h3><p>تنتهي الحكاية بنهاية سعيدة: ماء يجري كما ينبغي، وبيت مطمئن. وإن بدأت قطرة جديدة، فرقمنا عندك.</p><a class="btn tel" href="tel:0548001589" style="margin-top:14px">اتصل الآن</a></div><figure class="fg"><img src="5.jpg" alt="ماء صافٍ يتدفق من خلاط حديث" width="800" height="600" loading="lazy" onerror="this.remove()"></figure><b class="jn">✓</b></article>
+<article class="ch"><div class="tx rv"><small>الفصل الأول</small><h3>تبدأ بقطرة</h3><p>كل شيء يبدأ بقطرة تتسرب خلف الحوض، أو بلاعة بطيئة، أو خلاط لا يغلق جيدًا. وتجاهلها يكبّر المشكلة.</p></div><figure class="fg"><img src="1.jpg" alt="تسريب مياه من أنبوب تحت الحوض" width="800" height="600" decoding="async" onerror="this.remove()"></figure><b class="jn">1</b></article>
+<article class="ch r"><div class="tx rv"><small>الفصل الثاني</small><h3>اتصال واحد… وعدّة جاهزة</h3><p>تتصل أو ترسل واتساب وتصف المشكلة وترفق صورة. نحدد معك الخطوة المناسبة ونوضح لك التفاصيل قبل البدء.</p></div><figure class="fg"><img src="2.jpg" alt="عدة السباكة من مفاتيح وأدوات" width="800" height="600" decoding="async" onerror="this.remove()"></figure><b class="jn">2</b></article>
+<article class="ch"><div class="tx rv"><small>الفصل الثالث</small><h3>نصل ونبدأ العمل</h3><p>نصل إلى موقعك داخل الرياض ونبدأ بتنفيذ الإصلاح أو التركيب المتفق عليه بعناية وترتيب.</p></div><figure class="fg"><img src="3.jpg" alt="سباك يصلح وصلة أنبوب بمفتاح" width="800" height="600" decoding="async" onerror="this.remove()"></figure><b class="jn">3</b></article>
+<article class="ch r"><div class="tx rv"><small>الفصل الرابع</small><h3>نختم بإتقان</h3><p>نتأكد من عمل ما تم تنفيذه، ونترك المكان مرتبًا، ونوضح لك ما يلزم للعناية به.</p></div><figure class="fg"><img src="4.jpg" alt="حمام حديث بحوض وخلاط جديدين" width="800" height="600" decoding="async" onerror="this.remove()"></figure><b class="jn">4</b></article>
+<article class="ch"><div class="tx rv"><small>الفصل الأخير</small><h3>ويعود الماء رائقًا</h3><p>تنتهي الحكاية بنهاية سعيدة: ماء يجري كما ينبغي، وبيت مطمئن. وإن بدأت قطرة جديدة، فرقمنا عندك.</p><a class="btn tel" href="tel:0548001589" style="margin-top:14px">اتصل الآن</a></div><figure class="fg"><img src="5.jpg" alt="ماء صافٍ يتدفق من خلاط حديث" width="800" height="600" decoding="async" onerror="this.remove()"></figure><b class="jn">✓</b></article>
 </div></div></section>
 
 <section id="services"><div class="w">
@@ -356,7 +356,7 @@ $$('.rv').forEach(e=>{e.style.transitionDelay=([...e.parentNode.children].indexO
 const hd=$('#hd'),pg=$('#pg'),stp=$('#stp'),chs=$$('.ch');
 const tick=()=>{hd.classList.toggle('s',scrollY>30);pg.style.transform='scaleX('+Math.min(1,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+')';
  const r=stp.getBoundingClientRect(),p=RM?1:Math.max(0,Math.min(1,(innerHeight*.62-r.top)/r.height));stp.style.setProperty('--p',p);
- chs.forEach(c=>{const m=(c.offsetTop+c.offsetHeight/2)/stp.offsetHeight;c.classList.toggle('on',RM||p>=m-.03)})};
+ chs.forEach(c=>{if(RM||c.getBoundingClientRect().top<innerHeight*.9)c.classList.add('on')})};
 addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);tick();
 /* water rings on click */
 if(!RM)addEventListener('pointerdown',e=>{const r=document.createElement('i');r.className='rpl';r.style.left=e.clientX+'px';r.style.top=e.clientY+'px';document.body.appendChild(r);setTimeout(()=>r.remove(),950)});
